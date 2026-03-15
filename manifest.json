@@ -1,0 +1,11 @@
+{
+	"id": "task-decompose-plugin",
+	"name": "任务分解",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "极简的任务分解插件，支持无限细分任务，可自定义分解模板，支持快捷键和右键菜单操作",
+	"author": "阿卡壶&gemini",
+	"authorUrl": "https://github.com",
+	"fundingUrl": "https://github.com",
+	"isDesktopOnly": false
+}
